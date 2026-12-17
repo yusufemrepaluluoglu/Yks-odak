@@ -23,6 +23,35 @@
       });
     }
   </script>
+  <style>
+    html:not([data-theme="light"]),
+    html:not([data-theme="light"]) body,
+    html:not([data-theme="light"]) main,
+    html:not([data-theme="light"]) .main,
+    html:not([data-theme="light"]) .main-content,
+    html:not([data-theme="light"]) .content,
+    html:not([data-theme="light"]) .content-area,
+    html:not([data-theme="light"]) .app,
+    html:not([data-theme="light"]) .app-shell,
+    html:not([data-theme="light"]) .app-container,
+    html:not([data-theme="light"]) .layout,
+    html:not([data-theme="light"]) .workspace,
+    html:not([data-theme="light"]) .view-container,
+    [data-theme="amoled"],
+    [data-theme="amoled"] body,
+    [data-theme="amoled"] main {
+      --bg: #000000 !important;
+      --bg-main: #000000 !important;
+      --bg-body: #000000 !important;
+      --bg-page: #000000 !important;
+      --bg-app: #000000 !important;
+      --page-bg: #000000 !important;
+      --main-bg: #000000 !important;
+      background: #000000 !important;
+      background-color: #000000 !important;
+      color-scheme: dark;
+    }
+  </style>
 
   <!-- Tailwind CSS -->
   <script src="https://cdn.tailwindcss.com"></script>
