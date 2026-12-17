@@ -1,1 +1,18 @@
+{
+  "name": "YKS Odak & Ders Takip",
+  "short_name": "YKS Odak",
+  "start_url": "/Yks-odak/",
+  "scope": "/Yks-odak/",
+  "display": "standalone",
+  "background_color": "#0D0E12",
+  "theme_color": "#0D0E12",
+  "icons": [
+    {
+      "src": "icon.jpg",
+      "sizes": "192x192 512x512 1024x1024",
+      "type": "image/jpeg",
+      "purpose": "any"
+    }
+  ]
+}
 
