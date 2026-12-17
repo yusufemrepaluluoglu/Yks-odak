@@ -11,6 +11,18 @@
   <link rel="manifest" href="manifest.json" />
   <link rel="icon" href="icon.jpg" />
   <link rel="apple-touch-icon" href="icon.jpg" />
+  <link rel="manifest" href="manifest.json" />
+  <link rel="icon" href="icon.jpg" />
+  <link rel="apple-touch-icon" href="icon.jpg" />
+  <meta name="theme-color" content="#0D0E12" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <script>
+    if ('serviceWorker' in navigator) {
+      window.addEventListener('load', () => {
+        navigator.serviceWorker.register('./sw.js').catch(() => {});
+      });
+    }
+  </script>
 
   <!-- Tailwind CSS -->
   <script src="https://cdn.tailwindcss.com"></script>
